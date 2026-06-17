@@ -1,0 +1,14 @@
+C:\Users\User\Downloads\atividade\ATP-Estudo Dirigido-CPF\bin\Debug\net10.0\ATP-Estudo Dirigido-CPF.exe
+C:\Users\User\Downloads\atividade\ATP-Estudo Dirigido-CPF\bin\Debug\net10.0\ATP-Estudo Dirigido-CPF.deps.json
+C:\Users\User\Downloads\atividade\ATP-Estudo Dirigido-CPF\bin\Debug\net10.0\ATP-Estudo Dirigido-CPF.runtimeconfig.json
+C:\Users\User\Downloads\atividade\ATP-Estudo Dirigido-CPF\bin\Debug\net10.0\ATP-Estudo Dirigido-CPF.dll
+C:\Users\User\Downloads\atividade\ATP-Estudo Dirigido-CPF\bin\Debug\net10.0\ATP-Estudo Dirigido-CPF.pdb
+C:\Users\User\Downloads\atividade\ATP-Estudo Dirigido-CPF\obj\Debug\net10.0\ATP-Estudo Dirigido-CPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\atividade\ATP-Estudo Dirigido-CPF\obj\Debug\net10.0\ATP-Estudo Dirigido-CPF.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\atividade\ATP-Estudo Dirigido-CPF\obj\Debug\net10.0\ATP-Estudo Dirigido-CPF.AssemblyInfo.cs
+C:\Users\User\Downloads\atividade\ATP-Estudo Dirigido-CPF\obj\Debug\net10.0\ATP-Estudo Dirigido-CPF.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\atividade\ATP-Estudo Dirigido-CPF\obj\Debug\net10.0\ATP-Estudo Dirigido-CPF.dll
+C:\Users\User\Downloads\atividade\ATP-Estudo Dirigido-CPF\obj\Debug\net10.0\refint\ATP-Estudo Dirigido-CPF.dll
+C:\Users\User\Downloads\atividade\ATP-Estudo Dirigido-CPF\obj\Debug\net10.0\ATP-Estudo Dirigido-CPF.pdb
+C:\Users\User\Downloads\atividade\ATP-Estudo Dirigido-CPF\obj\Debug\net10.0\ATP-Estudo Dirigido-CPF.genruntimeconfig.cache
+C:\Users\User\Downloads\atividade\ATP-Estudo Dirigido-CPF\obj\Debug\net10.0\ref\ATP-Estudo Dirigido-CPF.dll
